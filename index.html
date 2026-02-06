@@ -3,10 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Valentine's Day Interactive Web Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8d2d2;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            color: #c20000;
+        }
+        .heart {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background-color: #ff4162;
+            position: relative;
+            transform: rotate(-45deg);
+            margin: 10px;
+        }
+        .heart:before, .heart:after {
+            content: "";
+            background-color: #ff4162;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            position: absolute;
+        }
+        .heart:before {
+            top: -25px;
+            left: 0;
+        }
+        .heart:after {
+            left: 25px;
+            top: 0;
+        }
+        button {
+            background-color: #c20000;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 1.2em;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #b00000;
+        }
+    </style>
 </head>
 <body>
-    <h1>Hello, World!</h1>
-    <p>Current Date and Time (UTC): 2026-02-06 12:33:05</p>
+    <h1>Happy Valentine's Day!</h1>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <p>Click the button for a sweet surprise!</p>
+    <button onclick="displayMessage()">Click me!</button>
+    <script>
+        function displayMessage() {
+            alert('Happy Valentine’s Day! Spread love and joy!');
+        }
+    </script>
 </body>
 </html>
